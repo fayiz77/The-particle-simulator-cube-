@@ -1,0 +1,3 @@
+export function useAnimation() {
+  return {};
+}
